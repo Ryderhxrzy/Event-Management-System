@@ -1,0 +1,471 @@
+:root {
+    --dark-purple: rgb(42,19,107);
+    --bright-red: rgb(217,39,31);
+    --bright-blue: rgb(4,147,220);
+    --bright-green: #4CAF50;
+    --text-color: #333;
+    --bg-color: #f5f5f5;
+    --box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    --asterisk-color: rgb(217,39,31);
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile-picture-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    border: 3px solid #e9ecef;
+}
+
+.profile-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.default-profile-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 64px;
+    color: #adb5bd;
+}
+
+.password-requirements {
+    margin-top: 10px;
+}
+
+.requirement {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+    color: #6c757d;
+}
+
+.requirement i {
+    width: 16px;
+}
+
+.requirement.valid {
+    color: #198754;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control.is-valid {
+    border-color: #198754;
+}
+
+.d-none {
+    display: none !important;
+}
+
+.upload-container {
+    border: 2px dashed #ddd;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#idPreviewImg, #corPreviewImg {
+    max-height: 300px;
+    object-fit: contain;
+}
+
+.profile-picture-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    position: relative;
+}
+.profile-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid var(--text-color);
+}
+.upload-container {
+    border: 2px dashed var(--dark-purple);
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.asterisk {
+    color: var(--asterisk-color);
+}
+
+/* Main Container */
+.main-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.auth-box {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    display: flex;
+    min-height: 600px;
+}
+
+/* Form Side */
+.form-side {
+    width: 50%;
+    padding: 40px;
+    position: relative;
+}
+
+.forms-container {
+    max-width: 400px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Form Sections */
+.form-section {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+    position: absolute;
+    width: 100%;
+    transform: translateX(-20px);
+}
+
+.form-section.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    position: relative;
+}
+
+/* Image Side - Updated to include image above text */
+.image-side {
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        var(--dark-purple) 0%,
+        var(--bright-blue) 50%,
+        var(--dark-purple) 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: 200% 200%;
+    animation: gradientAnimation 15s ease infinite;
+}
+
+/* Update image styles to show and position it */
+.image-side img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.image-overlay {
+    position: relative;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    z-index: 1;
+}
+
+/* Update responsive design */
+@media (max-width: 768px) {
+    .image-side img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 15px;
+    }
+}
+
+.image-overlay h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.image-overlay p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Add animation to the gradient */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.image-side {
+    background-size: 200% 200%;
+    animation: gradientAnimation 15s ease infinite;
+}
+
+/* Update responsive design for the gradient side */
+@media (max-width: 768px) {
+    .image-side {
+        height: 250px;
+    }
+
+    .image-overlay h1 {
+        font-size: 2rem;
+    }
+
+    .image-overlay p {
+        font-size: 1rem;
+    }
+}
+
+/* Form Elements */
+.form-control {
+    padding: 0.75rem 1rem;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--bright-blue);
+    box-shadow: 0 0 0 0.2rem rgba(4, 147, 220, 0.15);
+}
+
+.card {
+    border-radius: 15px;
+    margin-top: 2rem;
+}
+
+.card-body {
+    border-radius: 15px;
+}
+
+.table {
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+.table th {
+    width: 40%;
+    background-color: #f8f9fa;
+    padding: 1rem;
+}
+
+.table td {
+    padding: 1rem;
+}
+
+.display-6 {
+    color: var(--dark-purple);
+    font-weight: 600;
+}
+
+/* Page Transition Effects */
+.page-transition {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #4CAF50, #2196F3, #673AB7);
+    transform: translateX(100%);
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.3s ease-out;
+}
+
+/* SweetAlert2 Custom Styles */
+.swal2-popup {
+    border-radius: 15px !important;
+}
+
+.swal2-title {
+    color: #333 !important;
+    font-size: 1.5rem !important;
+}
+
+.swal2-html-container {
+    color: #666 !important;
+}
+
+/* Animation for SweetAlert */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -20px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+.animated {
+    animation-duration: 0.3s;
+    animation-fill-mode: both;
+}
+
+.fadeInDown {
+    animation-name: fadeInDown;
+}
+
+/* Buttons */
+/* Update the button styles with gradient */
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        var(--dark-purple) 0%,
+        var(--bright-blue) 50%,
+        var(--dark-purple) 100%
+    );
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background-size: 200% 200%;
+    animation: buttonGradient 15s ease infinite;
+}
+
+.btn-primary:hover {
+    background-size: 200% 200%;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(42, 19, 107, 0.3);
+}
+
+.custom-confirm-button {
+    background: linear-gradient(135deg, rgb(42,19,107) 0%, rgb(4,147,220) 50%, rgb(42,19,107) 100%) !important;
+    border: none !important;
+    padding: 12px 24px !important;
+    font-weight: 500 !important;
+    background-size: 200% auto !important;
+    transition: all 0.3s ease !important;
+}
+
+.custom-confirm-button:hover {
+    background-position: right center !important;
+    box-shadow: 0 2px 10px rgba(42,19,107,0.3) !important;
+}
+
+/* Add button gradient animation */
+
+
+/* Update Google button to match the theme */
+.google-btn {
+    background: white;
+    border: 2px solid #eee;
+    color: #444;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.google-btn:hover {
+    border-color: var(--bright-blue);
+    color: var(--bright-blue);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(217, 39, 31, 0.1);
+}
+
+/* Separator */
+.separator {
+    text-align: center;
+    margin: 1.5rem 0;
+    position: relative;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 45%;
+    height: 1px;
+    background-color: #eee;
+}
+
+.separator::before { left: 0; }
+.separator::after { right: 0; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .auth-box {
+        flex-direction: column-reverse;
+    }
+
+    .form-side,
+    .image-side {
+        width: 100%;
+    }
+
+    .image-side {
+        height: 200px;
+    }
+
+    .form-side {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-container {
+        padding: 10px;
+    }
+
+    .auth-box {
+        border-radius: 10px;
+    }
+}

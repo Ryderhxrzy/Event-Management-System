@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.main-container {
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  padding: 20px;
+}
+
+.scrollable-container {
+  display: flex;
+  flex-grow: 1;
+  align-items: center; 
+  justify-content: center;
+  max-height: 90%;
+  width: 60%;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.image-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+}
+

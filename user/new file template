@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> - BCP Event System</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/image/bcp.ico">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/jquery.dataTables.min.css">
+    <!-- Add jQuery before other JS libraries -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.13/jspdf.plugin.autotable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.16.9/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="preloader"></div>
+    <?php include_once('../includes/student_header.php') ?>
+    <div class="mcw">
+        <div class="cv">
+            <div class="content">
+                <div class="page-title-container">
+                    <h1><i class="fa fa-home" aria-hidden="true"></i> Home / Announcement</h1>
+                    <div class="subtitle">
+                        Latest Event Announcement: Stay updated with our upcoming events!
+                    </div>                
+                </div>
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        
+                    </div>
+                    <div class="panel-body">
+                        <div class="panel-responsive">
+                            <div class="table-responsive" id="announcement">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
+
+
+

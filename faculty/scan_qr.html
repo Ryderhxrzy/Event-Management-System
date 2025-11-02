@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QR Code Scanner</title>
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+    <style>
+        #reader {
+            width: 300px;
+            margin: 20px auto;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:center;">QR Code Scanner</h2>
+
+    <div id="reader"></div>
+    <div id="result">Scan a QR Code to see result here</div>
+
+    <script>
+        function onScanSuccess(decodedText, decodedResult) {
+            // Handle the scanned code
+            document.getElementById('result').innerText = `Scanned Result: ${decodedText}`;
+        }
+
+        function onScanError(errorMessage) {
+            // optional: handle scan error, typically you don't need to do anything here
+            console.warn(`QR Scan Error: ${errorMessage}`);
+        }
+
+        let html5QrcodeScanner = new Html5QrcodeScanner(
+            "reader", 
+            { fps: 10, qrbox: 250 }, 
+            /* verbose= */ false);
+        html5QrcodeScanner.render(onScanSuccess, onScanError);
+    </script>
+
+</body>
+</html>

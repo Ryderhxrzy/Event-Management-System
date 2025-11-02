@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        
+        .bus-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            position: relative;
+        }
+        
+        .bus {
+            width: 100%;
+            aspect-ratio: 2 / 1;
+            background-color: #e0e0e0;
+            border-radius: 30px;
+            position: relative;
+            overflow: hidden;
+            border: 4px solid #666;
+            margin-bottom: 20px;
+        }
+        
+        .driver-area {
+            position: absolute;
+            top: 5%;
+            left: 5%;
+            width: 8%;
+            height: 16%;
+            min-width: 30px;
+            min-height: 30px;
+            background-color: #9e9e9e;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #333;
+        }
+        
+        .steering-wheel {
+            width: 60%;
+            height: 60%;
+            background-color: #333;
+            border-radius: 50%;
+            position: relative;
+        }
+        
+        .steering-wheel::after {
+            content: "";
+            position: absolute;
+            top: 20%;
+            left: 20%;
+            width: 60%;
+            height: 60%;
+            background-color: #666;
+            border-radius: 50%;
+        }
+        
+        .door {
+            position: absolute;
+            background-color: #a5d6a7;
+            border: 2px solid #333;
+        }
+        
+        .front-door {
+            width: 4%;
+            height: 20%;
+            min-width: 15px;
+            top: 5%;
+            right: 25%;
+        }
+        
+        .back-door {
+            width: 4%;
+            height: 20%;
+            min-width: 15px;
+            top: 5%;
+            right: 15%;
+        }
+        
+        .seat {
+            width: 8%;
+            height: 10%;
+            min-width: 25px;
+            min-height: 25px;
+            background-color: #bbdefb;
+            border-radius: 5px;
+            border: 2px solid #333;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: clamp(10px, 2vw, 14px);
+            color: #333;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .seat:hover {
+            background-color: #90caf9;
+        }
+        
+        .seat.reserved {
+            background-color: #ef9a9a;
+            cursor: not-allowed;
+        }
+        
+        .seat.selected {
+            background-color: #a5d6a7;
+        }
+        
+        .aisle {
+            position: absolute;
+            width: 10%;
+            height: 70%;
+            top: 28%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #f5f5f5;
+        }
+        
+        .control-panel {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 3px;
+            border: 1px solid #333;
+        }
+        
+        .legend-available {
+            background-color: #bbdefb;
+        }
+        
+        .legend-reserved {
+            background-color: #ef9a9a;
+        }
+        
+        .legend-selected {
+            background-color: #a5d6a7;
+        }
+        
+        .reset-button {
+            padding: 8px 16px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .reset-button:hover {
+            background-color: #d32f2f;
+        }
+        
+        .bus-front {
+            width: 0;
+            height: 0;
+            border-left: 5% solid transparent;
+            border-right: 5% solid transparent;
+            border-bottom: 5% solid #666;
+            position: absolute;
+            top: -2.5%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .windshield {
+            width: 25%;
+            height: 10%;
+            background-color: #b3e5fc;
+            border: 2px solid #333;
+            position: absolute;
+            top: 5%;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px 10px 0 0;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .selected-seats {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        
+        @media (max-width: 600px) {
+            .bus {
+                aspect-ratio: 1.5 / 1;
+            }
+            
+            .control-panel {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .seat {
+                font-size: 10px;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .bus {
+                aspect-ratio: 1.2 / 1;
+            }
+            
+            .legend {
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bus-container">
+        <div class="header">
+            <h1>Bus Seating Layout</h1>
+            <p>Click on a seat to select/deselect it</p>
+        </div>
+        
+        <div class="bus" id="bus-layout">
+            <div class="bus-front"></div>
+            <div class="windshield"></div>
+            <div class="driver-area">
+                <div class="steering-wheel"></div>
+            </div>
+            
+            <div class="door front-door"></div>
+            <div class="door back-door"></div>
+            
+            <div class="aisle"></div>
+            
+            <!-- Seats will be generated by JavaScript -->
+        </div>
+        
+        <div class="control-panel">
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color legend-available"></div>
+                    <span>Available</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-reserved"></div>
+                    <span>Reserved</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-selected"></div>
+                    <span>Selected</span>
+                </div>
+            </div>
+            
+            <button class="reset-button" onclick="resetSeats()">Reset All</button>
+        </div>
+        
+        <div class="selected-seats">
+            <p>Selected seats: <span id="selected-seats-list">None</span></p>
+        </div>
+    </div>
+
+    <script>
+        // Define seat layout
+        const seatLayout = [
+            // Left side seats [seat number, left position %, top position %]
+            [1, 10, 30],
+            [2, 20, 30],
+            [3, 10, 42],
+            [4, 20, 42],
+            [5, 10, 54],
+            [6, 20, 54],
+            [7, 10, 66],
+            [8, 20, 66],
+            [9, 10, 78],
+            [10, 20, 78],
+            
+            // Right side seats
+            [11, 70, 30],
+            [12, 80, 30],
+            [13, 70, 42],
+            [14, 80, 42],
+            [15, 70, 54],
+            [16, 80, 54],
+            [17, 70, 66],
+            [18, 80, 66],
+            [19, 70, 78],
+            [20, 80, 78],
+            
+            // Back row seats
+            [21, 20, 90],
+            [22, 35, 90],
+            [23, 50, 90],
+            [24, 65, 90],
+            [25, 80, 90]
+        ];
+        
+        // Random reserved seats
+        const reservedSeats = [2, 5, 13, 18, 22];
+        
+        // Create seats dynamically
+        document.addEventListener('DOMContentLoaded', function() {
+            const busLayout = document.getElementById('bus-layout');
+            
+            // Generate all seats
+            seatLayout.forEach(seatInfo => {
+                const [seatNum, leftPos, topPos] = seatInfo;
+                
+                const seat = document.createElement('div');
+                seat.id = `seat-${seatNum}`;
+                seat.className = 'seat';
+                seat.textContent = seatNum;
+                seat.style.left = `${leftPos}%`;
+                seat.style.top = `${topPos}%`;
+                
+                if (reservedSeats.includes(seatNum)) {
+                    seat.classList.add('reserved');
+                }
+                
+                seat.addEventListener('click', toggleSeat);
+                busLayout.appendChild(seat);
+            });
+        });
+        
+        function toggleSeat(event) {
+            const seat = event.target;
+            
+            if (seat.classList.contains('reserved')) {
+                return; // Cannot select reserved seats
+            }
+            
+            seat.classList.toggle('selected');
+            updateSelectedSeats();
+        }
+        
+        function updateSelectedSeats() {
+            const selectedSeats = document.querySelectorAll('.seat.selected');
+            const selectedSeatsList = document.getElementById('selected-seats-list');
+            
+            if (selectedSeats.length === 0) {
+                selectedSeatsList.textContent = 'None';
+            } else {
+                const seatNumbers = Array.from(selectedSeats).map(seat => seat.textContent);
+                selectedSeatsList.textContent = seatNumbers.join(', ');
+            }
+        }
+        
+        function resetSeats() {
+            const selectedSeats = document.querySelectorAll('.seat.selected');
+            selectedSeats.forEach(seat => {
+                seat.classList.remove('selected');
+            });
+            updateSelectedSeats();
+        }
+        
+        // Make layout responsive on window resize
+        window.addEventListener('resize', function() {
+            // Optional additional responsive behaviors could be added here
+        });
+    </script>
+</body>
+</html>

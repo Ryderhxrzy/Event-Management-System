@@ -1,0 +1,229 @@
+.bus-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    position: relative;
+}
+
+.bus {
+    width: 100%;
+    aspect-ratio: 2.5 / 1;
+    background-color: #e0e0e0;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    border: 4px solid #666;
+    margin-bottom: 20px;
+}
+
+.driver-area {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 8%;
+    height: 16%;
+    min-width: 30px;
+    min-height: 30px;
+    background-color: #9e9e9e;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #333;
+    z-index: 10;
+}
+
+.driver-label {
+    position: absolute;
+    top: 22%;
+    left: 5%;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 10;
+}
+
+.teacher-seat {
+    background-color: #ffeb3b !important;
+    color: #000 !important;
+}
+
+.steering-wheel {
+    width: 60%;
+    height: 60%;
+    background-color: #333;
+    border-radius: 50%;
+    position: relative;
+}
+
+.steering-wheel::after {
+    content: "";
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    width: 60%;
+    height: 60%;
+    background-color: #666;
+    border-radius: 50%;
+}
+
+.door {
+    position: absolute;
+    background-color: #a5d6a7;
+    border: 2px solid #333;
+}
+
+.front-door {
+    width: 4%;
+    height: 20%;
+    min-width: 15px;
+    top: 5%;
+    right: 25%;
+}
+
+.back-door {
+    width: 4%;
+    height: 20%;
+    min-width: 15px;
+    top: 5%;
+    right: 15%;
+}
+
+.seat {
+    width: 8%;
+    height: 10%;
+    min-width: 25px;
+    min-height: 25px;
+    background-color: #bbdefb;
+    border-radius: 5px;
+    border: 2px solid #333;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(10px, 2vw, 14px);
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.seat:hover {
+    background-color: #90caf9;
+}
+
+.seat.occupied {
+    background-color: #ef9a9a;
+    cursor: not-allowed;
+}
+
+.seat.selected {
+    background-color: #a5d6a7;
+}
+
+.aisle {
+    position: absolute;
+    width: 10%;
+    height: 70%;
+    top: 28%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #f5f5f5;
+}
+
+.bus-front {
+    width: 0;
+    height: 0;
+    border-left: 5% solid transparent;
+    border-right: 5% solid transparent;
+    border-bottom: 5% solid #666;
+    position: absolute;
+    top: -2.5%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.windshield {
+    width: 25%;
+    height: 10%;
+    background-color: #b3e5fc;
+    border: 2px solid #333;
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px 10px 0 0;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    border: 1px solid #333;
+}
+
+.legend-available {
+    background-color: #bbdefb;
+}
+
+.legend-occupied {
+    background-color: #ef9a9a;
+}
+
+.legend-selected {
+    background-color: #a5d6a7;
+}
+
+.legend-teacher {
+    background-color: #ffeb3b;
+}
+
+.student-selection {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.action-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+@media (max-width: 600px) {
+    .bus {
+        aspect-ratio: 1.8 / 1;
+    }
+    
+    .seat {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .bus {
+        aspect-ratio: 1.5 / 1;
+    }
+    
+    .legend {
+        gap: 10px;
+    }
+}

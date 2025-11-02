@@ -1,0 +1,496 @@
+Array
+(
+    [title] => dwa
+    [description] => dwa
+    [event_organizer] => dwa
+    [event_capacity] => 2
+    [registration_deadline] => 2025-05-01T03:52
+    [payment_required] => 1
+    [price] => 233
+    [certificate_issuance] => 1
+    [certificate_type] => Digital
+    [start_date] => 2025-04-27T03:52
+    [end_date] => 2025-04-30T03:52
+    [no_of_days] => 3
+    [location] => dwadwa
+    [is_outside] => 1
+    [event_type] => Seminar
+    [course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+        )
+
+    [section] => Array
+        (
+            [0] => 03
+            [1] => 04
+        )
+
+    [provider_name] => dwafaw
+    [provider_contact_person] => Jhayr Cervantes
+    [provider_contact_number] => dwa
+    [provider_email] => dwa@gmail.com
+    [provider_address] => Camarin Caloocan City
+    [hotel_name] => dwa
+    [hotel_contact_person] => Jhayr Cervantes
+    [hotel_contact_number] => dwadwadwa
+    [hotel_email] => dwa@gmail.com
+    [hotel_address] => Camarin Caloocan City
+    [hotel_notes] => wdadwadwa
+)
+
+Array
+(
+    [event_poster] => Array
+        (
+            [name] => 491896228_1353303192606451_7822808488614934121_n.png
+            [full_path] => 491896228_1353303192606451_7822808488614934121_n.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php905F.tmp
+            [error] => 0
+            [size] => 271385
+        )
+
+)
+Array
+(
+    [title] => dwadwa
+    [description] => fwadwa
+    [event_organizer] => fawdwa
+    [event_capacity] => 231
+    [registration_deadline] => 2025-05-01T07:26
+    [payment_required] => 1
+    [price] => 500
+    [certificate_issuance] => 1
+    [certificate_type] => Digital
+    [start_date] => 2025-04-28T07:26
+    [end_date] => 2025-04-30T07:26
+    [no_of_days] => 2
+    [location] => dwadwa
+    [is_outside] => 1
+    [event_type] => Seminar
+    [course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+        )
+
+    [section] => Array
+        (
+            [0] => 03
+            [1] => 04
+        )
+
+    [provider_name] => dwafaw
+    [provider_contact_person] => Jhayr Cervantes
+    [provider_contact_number] => dwa
+    [provider_email] => dwa@gmail.com
+    [provider_address] => Camarin Caloocan City
+    [hotel_name] => dwa
+    [hotel_contact_person] => Jhayr Cervantes
+    [hotel_contact_number] => dwadwadwa
+    [hotel_email] => dwa@gmail.com
+    [hotel_address] => Camarin Caloocan City
+    [hotel_notes] => dwadwadwa
+)
+
+Array
+(
+    [event_poster] => Array
+        (
+            [name] => 491896228_1353303192606451_7822808488614934121_n.png
+            [full_path] => 491896228_1353303192606451_7822808488614934121_n.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpE722.tmp
+            [error] => 0
+            [size] => 271385
+        )
+
+)
+Array
+(
+    [title] => dwa
+    [description] => dwa
+    [event_organizer] => dwa
+    [event_capacity] => 231
+    [registration_deadline] => 2025-04-27T07:33
+    [payment_required] => 1
+    [price] => 231
+    [certificate_issuance] => 1
+    [certificate_type] => Digital
+    [start_date] => 2025-04-28T07:34
+    [end_date] => 2025-04-30T07:34
+    [no_of_days] => 2
+    [location] => dwadwa
+    [is_outside] => 1
+    [event_type] => Seminar
+    [course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+        )
+
+    [section] => Array
+        (
+            [0] => 03
+            [1] => 04
+        )
+
+    [provider_name] => dwa
+    [provider_contact_person] => dwa
+    [provider_contact_number] => dwa
+    [provider_email] => dwa@gmail.com
+    [provider_address] => dwa
+    [hotel_name] => dwa
+    [hotel_contact_person] => dwa
+    [hotel_contact_number] => dwa
+    [hotel_email] => dwa@gmail.com
+    [hotel_address] => dwa
+    [hotel_notes] => dwa
+)
+
+Array
+(
+    [event_poster] => Array
+        (
+            [name] => 491896228_1353303192606451_7822808488614934121_n.png
+            [full_path] => 491896228_1353303192606451_7822808488614934121_n.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpEC03.tmp
+            [error] => 0
+            [size] => 271385
+        )
+
+)
+Array
+(
+    [event_id] => 1
+    [edit_title] => edit dwa
+    [edit_description] => edit dwa
+    [edit_event_organizer] => edit dwa
+    [edit_event_capacity] => 231231
+    [edit_registration_deadline] => 2025-05-01T08:16
+    [edit_payment_required] => 1
+    [edit_price] => 100.00
+    [edit_certificate_issuance] => 1
+    [edit_certificate_type] => Digital
+    [edit_start_date] => 2025-04-28T08:17
+    [edit_end_date] => 2025-05-02T08:17
+    [edit_no_of_days] => 4
+    [edit_location] => edit dwa
+    [edit_is_outside] => 1
+    [edit_event_type] => Seminar
+    [edit_course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [edit_year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+            [2] => 3rd Year
+        )
+
+    [edit_section] => Array
+        (
+            [0] => 05
+            [1] => 06
+            [2] => 07
+        )
+
+    [edit_provider_name] => edit 
+    [edit_provider_contact_person] => edit 
+    [edit_provider_contact_number] => edit 
+    [edit_provider_email] => dwa@gmail.com
+    [edit_provider_address] => dwadwadwa
+    [edit_hotel_name] => dwa
+    [edit_hotel_contact_person] => Jhayr Cervantes
+    [edit_hotel_contact_number] => dwadw
+    [edit_hotel_email] => adwa@gmail.com
+    [edit_hotel_address] => ddwa
+    [edit_hotel_notes] => dwadwadwa
+)
+
+Array
+(
+    [edit_event_poster] => Array
+        (
+            [name] => 491896228_1353303192606451_7822808488614934121_n.png
+            [full_path] => 491896228_1353303192606451_7822808488614934121_n.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php57FA.tmp
+            [error] => 0
+            [size] => 271385
+        )
+
+)
+Array
+(
+    [event_id] => 3
+    [edit_title] => edit
+    [edit_description] => dwadwa
+    [edit_event_organizer] => dwa
+    [edit_event_capacity] => 2311
+    [edit_registration_deadline] => 2025-05-01T08:27
+    [edit_payment_required] => 1
+    [edit_price] => 222.00
+    [edit_certificate_issuance] => 0
+    [edit_certificate_type] => Digital
+    [edit_start_date] => 2025-04-28T08:27
+    [edit_end_date] => 2025-04-30T08:27
+    [edit_no_of_days] => 2
+    [edit_location] => dwadwa
+    [edit_is_outside] => 1
+    [edit_event_type] => Seminar
+    [edit_course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [edit_year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+            [2] => 3rd Year
+        )
+
+    [edit_section] => Array
+        (
+            [0] => 03
+            [1] => 05
+            [2] => 06
+            [3] => 07
+        )
+
+    [edit_provider_name] => dwa
+    [edit_provider_contact_person] => dwa
+    [edit_provider_contact_number] => dwa
+    [edit_provider_email] => dwa@gmail.com
+    [edit_provider_address] => dwa
+    [edit_hotel_name] => dwa
+    [edit_hotel_contact_person] => Jhayr Cervantes
+    [edit_hotel_contact_number] => dwadwadwa
+    [edit_hotel_email] => dwa@gmail.com
+    [edit_hotel_address] => Camarin Caloocan City
+    [edit_hotel_notes] => dwadwadwa
+)
+
+Array
+(
+    [edit_event_poster] => Array
+        (
+            [name] => 491896228_1353303192606451_7822808488614934121_n.png
+            [full_path] => 491896228_1353303192606451_7822808488614934121_n.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php2B2.tmp
+            [error] => 0
+            [size] => 271385
+        )
+
+)
+Array
+(
+    [event_id] => 5
+    [edit_title] => edit dwa
+    [edit_description] => dwafwa
+    [edit_event_organizer] => dwadwa
+    [edit_event_capacity] => 23123111
+    [edit_registration_deadline] => 2025-05-01T12:53
+    [edit_payment_required] => 1
+    [edit_price] => 500.00
+    [edit_certificate_issuance] => 1
+    [edit_certificate_type] => Digital
+    [edit_start_date] => 2025-04-28T12:53
+    [edit_end_date] => 2025-04-30T12:53
+    [edit_no_of_days] => 2
+    [edit_location] => dwadwa
+    [edit_is_outside] => 1
+    [edit_event_type] => Seminar
+    [edit_course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [edit_year_level] => Array
+        (
+            [0] => 4th Year
+        )
+
+    [edit_section] => Array
+        (
+            [0] => 05
+        )
+
+    [edit_provider_name] => dwa
+    [edit_provider_contact_person] => dwa
+    [edit_provider_contact_number] => dwa
+    [edit_provider_email] => dwa@gmail.com
+    [edit_provider_address] => dwadwa
+    [edit_hotel_name] => dwadwadw
+    [edit_hotel_contact_person] => dwa
+    [edit_hotel_contact_number] => dwa
+    [edit_hotel_email] => dwa@gmail.com
+    [edit_hotel_address] => dwadwa
+    [edit_hotel_notes] => dwa
+)
+
+Array
+(
+    [edit_event_poster] => Array
+        (
+            [name] => 
+            [full_path] => 
+            [type] => 
+            [tmp_name] => 
+            [error] => 4
+            [size] => 0
+        )
+
+)
+Array
+(
+    [event_id] => 4
+    [edit_title] => dwadwaedit
+    [edit_description] => dwadwa
+    [edit_event_organizer] => dwadwa
+    [edit_event_capacity] => 231
+    [edit_registration_deadline] => 2025-05-01T08:36
+    [edit_payment_required] => 1
+    [edit_price] => 200.00
+    [edit_certificate_issuance] => 1
+    [edit_certificate_type] => Digital
+    [edit_start_date] => 2025-04-27T08:37
+    [edit_end_date] => 2025-04-30T08:37
+    [edit_no_of_days] => 3
+    [edit_location] => dwadwa
+    [edit_is_outside] => 1
+    [edit_event_type] => Field Trip/Tour
+    [edit_course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [edit_year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+        )
+
+    [edit_section] => Array
+        (
+            [0] => 03
+            [1] => 04
+        )
+
+    [edit_provider_name] => dwafaw
+    [edit_provider_contact_person] => Jhayr Cervantes
+    [edit_provider_contact_number] => dwa
+    [edit_provider_email] => dwa@gmail.com
+    [edit_provider_address] => Camarin Caloocan City
+    [edit_hotel_name] => dwa
+    [edit_hotel_contact_person] => Jhayr Cervantes
+    [edit_hotel_contact_number] => dwadwadwa
+    [edit_hotel_email] => dwa@gmail.com
+    [edit_hotel_address] => Camarin Caloocan City
+    [edit_hotel_notes] => dwadwa
+)
+
+Array
+(
+    [edit_event_poster] => Array
+        (
+            [name] => 
+            [full_path] => 
+            [type] => 
+            [tmp_name] => 
+            [error] => 4
+            [size] => 0
+        )
+
+)
+Array
+(
+    [event_id] => 4
+    [edit_title] => dwadwa edit
+    [edit_description] => dwadwa
+    [edit_event_organizer] => dwadwa
+    [edit_event_capacity] => 231
+    [edit_registration_deadline] => 2025-05-01T08:36
+    [edit_payment_required] => 1
+    [edit_price] => 200.00
+    [edit_certificate_issuance] => 1
+    [edit_certificate_type] => Digital
+    [edit_start_date] => 2025-04-27T08:37
+    [edit_end_date] => 2025-04-30T08:37
+    [edit_no_of_days] => 3
+    [edit_location] => dwadwa
+    [edit_is_outside] => 1
+    [edit_event_type] => Field Trip/Tour
+    [edit_course] => Array
+        (
+            [0] => BEED
+            [1] => BLIS
+        )
+
+    [edit_year_level] => Array
+        (
+            [0] => 1st Year
+            [1] => 2nd Year
+        )
+
+    [edit_section] => Array
+        (
+            [0] => 03
+            [1] => 04
+        )
+
+    [edit_provider_name] => dwafaw
+    [edit_provider_contact_person] => Jhayr Cervantes
+    [edit_provider_contact_number] => dwa
+    [edit_provider_email] => dwa@gmail.com
+    [edit_provider_address] => Camarin Caloocan City
+    [edit_hotel_name] => dwa
+    [edit_hotel_contact_person] => Jhayr Cervantes
+    [edit_hotel_contact_number] => dwadwadwa
+    [edit_hotel_email] => dwa@gmail.com
+    [edit_hotel_address] => Camarin Caloocan City
+    [edit_hotel_notes] => dwadwa
+)
+
+Array
+(
+    [edit_event_poster] => Array
+        (
+            [name] => 
+            [full_path] => 
+            [type] => 
+            [tmp_name] => 
+            [error] => 4
+            [size] => 0
+        )
+
+)
